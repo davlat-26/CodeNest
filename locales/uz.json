@@ -1,0 +1,80 @@
+{
+  "languageSelector": {
+    "selectLanguage": "Tilni tanlang"
+  },
+  "nav": {
+    "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "greeting": "Salom, men",
+    "name": "Davlat",
+    "title": "Frontend dasturchisi | React & Web Dasturlash",
+    "description": "1+ yil tajribaga ega professional frontend dasturchiman. Zamonaviy, responsive va foydalanishga qulay web ilovalar yaratishga ixtisoslashgan.",
+    "viewProjects": "Loyihalarni ko'rish",
+    "contact": "Men bilan bog'laning"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "subtitle": "Mening professional yo'lim",
+    "name": "Ismim:",
+    "intro": "1+ yil tajribaga ega React va JavaScript bo'yicha professional frontend dasturchiman. Zamonaviy, responsive web ilovalar yaratishga ixtisoslashgan.",
+    "goals": "Mening maqsadim:",
+    "goal1": "Zamonaviy va responsive web saytlar yaratish",
+    "goal2": "Foydalanuvchi tajribasi (UX) ga e'tibor berish",
+    "goal3": "React best practices bo'yicha toza kod yozish",
+    "goal4": "Kutilishni ortiqcha oshiradigan sifatli yechimlar yaratish",
+    "stats": "Statistika:",
+    "experience": "Yil Tajriba",
+    "projects": "Yakunlangan Loyihalar",
+    "clients": "Qoniqarli Mijozlar"
+  },
+  "skills": {
+    "title": "Ko'nikmalarim",
+    "subtitle": "Texnologiyalar va vositalar",
+    "frontend": "Frontend",
+    "styling": "Styling",
+    "tools": "Vositalar"
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "subtitle": "So'nggi ishlar",
+    "viewCode": "GitHub",
+    "project1": {
+      "name": "E-commerce Sayt",
+      "description": "Tovar filtrash, savat va xavfsiz to'lov tizimi bilan savdo platformasi."
+    },
+    "project3": {
+      "name": "Dasturchi Portfoli",
+      "description": "GitHub integratsiyasi va loyihalar statistikasi bilan zamonaviy sayt."
+    },
+    "project4": {
+      "name": "Chat Ilova",
+      "description": "Real-time xabarlar, bildirishnomalar va foydalanuvchi profillari bilan platforma."
+    }
+  },
+  "contact": {
+    "title": "Men bilan bog'laning",
+    "subtitle": "Birgalikda ishlaymiz",
+    "name": "Ism",
+    "email": "Email",
+    "message": "Xabar",
+    "send": "Xabar yuborish",
+    "phone": "+998 95 315 51 28",
+    "emailAddr": "davlatjonmannonov89@gmail.com",
+    "telegram": "@davlatbe_26"
+  },
+  "footer": {
+    "copyright": "Barcha huquqlar himoyalangan.",
+    "connect": "Aloqa",
+    "backToTop": "Tepaga qaytish",
+    "description": "React, JavaScript va Next.js yordamida zamonaviy, responsive web ilovalar yaratuvchi frontend dasturchisi.",
+    "links": {
+      "github": "GitHub",
+      "telegram": "Telegram",
+      "email": "Email"
+    }
+  }
+}

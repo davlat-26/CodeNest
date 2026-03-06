@@ -1,0 +1,80 @@
+{
+  "languageSelector": {
+    "selectLanguage": "Select your language"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Davlat",
+    "title": "Frontend Developer | React & Web Development",
+    "description": "Professional frontend developer with 1+ year experience. Specialized in creating modern, responsive, and user-friendly web applications.",
+    "viewProjects": "View Projects",
+    "contact": "Get in Touch"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "My professional journey",
+    "name": "Name:",
+    "intro": "Professional frontend developer with 1+ year experience in React and JavaScript. Specialized in creating modern, responsive web applications.",
+    "goals": "My Goals:",
+    "goal1": "Build modern and responsive websites",
+    "goal2": "Focus on user experience (UX) in projects",
+    "goal3": "Write clean code following React best practices",
+    "goal4": "Create quality solutions that exceed expectations",
+    "stats": "Statistics:",
+    "experience": "Year Experience",
+    "projects": "Projects Completed",
+    "clients": "Satisfied Clients"
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "subtitle": "Tools and technologies I work with",
+    "frontend": "Frontend",
+    "styling": "Styling & Design",
+    "tools": "Tools & Platforms"
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "Recent work and solutions",
+    "viewCode": "GitHub",
+    "project1": {
+      "name": "E-commerce Platform",
+      "description": "Full-featured e-commerce site with product filtering, cart, and secure checkout."
+    },
+    "project3": {
+      "name": "Developer Portfolio",
+      "description": "Modern portfolio website with GitHub integration and analytics showcase."
+    },
+    "project4": {
+      "name": "Chat Application",
+      "description": "Real-time messaging platform with notifications and user profiles."
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Let's work together",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "phone": "+998 95 315 51 28",
+    "emailAddr": "davlatjonmannonov89@gmail.com",
+    "telegram": "@davlatbe_26"
+  },
+  "footer": {
+    "copyright": "All rights reserved.",
+    "connect": "Connect",
+    "backToTop": "Back to top",
+    "description": "Frontend developer creating modern, responsive web applications with React, JavaScript, and Next.js.",
+    "links": {
+      "github": "GitHub",
+      "telegram": "Telegram",
+      "email": "Email"
+    }
+  }
+}
